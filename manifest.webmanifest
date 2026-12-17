@@ -1,0 +1,15 @@
+{
+  "name": "ドローン二等 学科トレーニング",
+  "short_name": "ドローン学科",
+  "description": "無人航空機 二等 学科試験の三択練習・模擬試験・教則",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#fafdfc",
+  "theme_color": "#4ecdc4",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}
